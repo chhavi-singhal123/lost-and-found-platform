@@ -2,9 +2,9 @@
 
 A full-stack web application designed to help campus communities report and recover lost items. Built with modern technologies, featuring secure authentication, item posting with images, inbox messaging, and a responsive user interface.
 
-![GitHub repo size](https://img.shields.io/github/repo-size/chhavi-singhal123/found_lost_project?style=flat-square)
-![GitHub license](https://img.shields.io/github/license/chhavi-singhal123/found_lost_project?style=flat-square)
-![GitHub issues](https://img.shields.io/github/issues/chhavi-singhal123/found_lost_project?style=flat-square)
+![GitHub repo size](https://img.shields.io/github/repo-size/chhavi-singhal123/lost-and-found-platform?style=flat-square)
+![GitHub license](https://img.shields.io/github/license/chhavi-singhal123/lost-and-found-platform?style=flat-square)
+![GitHub issues](https://img.shields.io/github/issues/chhavi-singhal123/lost-and-found-platform?style=flat-square)
 
 ---
 
@@ -45,7 +45,7 @@ A full-stack web application designed to help campus communities report and reco
 ## 📁 Project Structure
 
 ```text
-found_lost_project/
+lost-and-found-platform/
 ├── client/                  # Frontend application
 │   ├── public/              # Static assets
 │   ├── src/                 # Source code
@@ -76,8 +76,8 @@ found_lost_project/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/chhavi-singhal123/found_lost_project.git
-   cd found_lost_project
+  git clone https://github.com/chhavi-singhal123/lost-and-found-platform.git
+cd lost-and-found-platform
    ```
 
 2. **Install dependencies:**
@@ -148,9 +148,8 @@ _(Add screenshots of your application here for resume-worthy impact)_
 
 **Chhavi Singhal**
 
-- GitHub: [@chhavi-singhal123](https://github.com/chhavi-singhal123)
-
----
+- GitHub: https://github.com/chhavi-singhal123
+- Repository: https://github.com/chhavi-singhal123/lost-and-found-platform
 
 ## 📄 License
 
@@ -160,8 +159,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the issues page if you want to contribute.
-
+Contributions, issues, and feature requests are welcome. If you have ideas to improve the platform, feel free to open an issue or submit a pull request.
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
@@ -172,5 +170,5 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 🙏 Acknowledgments
 
-- Thanks to all the open-source contributors who created the amazing libraries used in this project!
-- Campus community feedback for shaping the features.
+- Built using the React, Node.js, Express, Tailwind CSS, and Vite ecosystems.
+- Thanks to the open-source community for providing the tools and libraries that made this project possible.
