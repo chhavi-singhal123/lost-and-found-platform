@@ -7,6 +7,21 @@ A full-stack web application designed to help campus communities report and reco
 ![GitHub issues](https://img.shields.io/github/issues/chhavi-singhal123/lost-and-found-platform?style=flat-square)
 
 ---
+## 🚀 Project Overview
+
+A modern full-stack **Lost & Found Platform** that enables students to report, browse, and recover lost belongings through secure authentication, image uploads, and direct communication between users.
+
+### ✨ Highlights
+
+- 🔐 JWT Authentication
+- 📱 Fully Responsive Design
+- 🖼️ Image Upload Support
+- 💬 Inbox Messaging
+- 🌙 Dark Mode
+- 🔍 Search & Filter
+- ⚡ Built with React, Node.js & Express
+
+---
 
 ## 🎯 Features
 
